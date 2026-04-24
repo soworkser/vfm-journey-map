@@ -66,8 +66,9 @@ body{background:var(--bg);color:var(--text);font-family:'Onest',sans-serif;font-
 
 /* МОБИЛЬНЫЙ — вертикальный список */
 @media (max-width:700px){
-  .stages-list{flex-direction:column;gap:10px;padding:0 16px 8px;}
-  .stage-card{border-right:none;border:0.5px solid var(--border);border-radius:16px;overflow:hidden;flex:none;min-width:unset;}
+  .stages-wrapper{overflow-x:visible !important;}
+  .stages-list{flex-direction:column;gap:10px;padding:0 16px 8px;min-width:unset !important;width:100% !important;}
+  .stage-card{border-right:none;border:0.5px solid var(--border);border-radius:16px;overflow:hidden;flex:none;min-width:unset;width:100%;}
   .stage-card:not(:last-child) .stage-card-header::after{display:none;}
   .stage-card-header{padding:14px 16px 12px;display:flex;align-items:center;gap:12px;border-radius:0;}
   .stage-card-header .num{font-size:9px;margin-bottom:0;flex-shrink:0;}
@@ -75,7 +76,6 @@ body{background:var(--bg);color:var(--text);font-family:'Onest',sans-serif;font-
   .stage-card-header .emo{display:block;font-size:26px;flex-shrink:0;}
   .stage-emo-row{display:none;}
   .stage-card-body{min-height:unset;padding:12px 16px 14px;}
-  .stages-wrapper{margin:0 !important;border-radius:0;overflow:visible !important;border-left:none;border-right:none;}
 }
 .act-item{font-size:12px;color:var(--muted);padding:4px 0;border-bottom:0.5px solid var(--border);display:flex;gap:6px;}
 .act-item::before{content:'·';color:var(--muted);}
